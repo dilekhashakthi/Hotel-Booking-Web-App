@@ -1,0 +1,50 @@
+<div>
+    <h2>Register</h2>
+    <p *ngIf="error" class="error">{{error}}</p>
+
+    <form (ngSubmit)="handleSubmit()">
+        <input 
+        type="text"
+        placeholder="First Name"
+        [(ngModel)]="formData.firstName"
+        name="firstName"
+        required
+        />
+
+        <input 
+        type="text"
+        placeholder="Last Name"
+        [(ngModel)]="formData.lastName"
+        name="lastName"
+        required
+        />
+
+        <input 
+        type="email"
+        placeholder="Email"
+        [(ngModel)]="formData.email"
+        name="email"
+        required
+        />
+
+        <input 
+        type="password"
+        placeholder="Password"
+        [(ngModel)]="formData.password"
+        name="password"
+        required
+        />
+
+        <input 
+        type="text"
+        placeholder="Phone Number"
+        [(ngModel)]="formData.phoneNumber"
+        name="phoneNumber"
+        required
+        />
+
+        <button type="submit">Register</button>
+    </form>
+    
+    <p>Allready have an account? <a routerLink="/login">Login</a></p>
+</div>

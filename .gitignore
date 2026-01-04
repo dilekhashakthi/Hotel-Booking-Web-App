@@ -1,0 +1,36 @@
+# =========================
+# Angular
+# =========================
+HotelBooking-Frontend/node_modules/
+HotelBooking-Frontend/dist/
+HotelBooking-Frontend/.angular/
+HotelBooking-Frontend/.cache/
+
+# =========================
+# Spring Boot
+# =========================
+HotelBooking-Backend/target/
+HotelBooking-Backend/.mvn/
+HotelBooking-Backend/.classpath
+HotelBooking-Backend/.project
+HotelBooking-Backend/.settings/
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+HotelBooking-Backend/HotelBooking/src/main/resources/application.properties
